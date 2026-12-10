@@ -32,6 +32,18 @@ export const siteConfig: SiteConfig = {
       slug: 'business-ideas',
       description: 'Business Ideas articles and buying advice',
     },
+    {
+      id: 'category-4',
+      name: 'Freelance Guides',
+      slug: 'freelance-guides',
+      description: 'Freelance Guides articles and buying advice',
+    },
+    {
+      id: 'category-5',
+      name: 'Business Finance',
+      slug: 'business-finance',
+      description: 'Business Finance articles and buying advice',
+    },
   ],
 };
 

@@ -32,5 +32,27 @@
       "profitable niches",
       "low cost business ideas"
     ]
+  },
+  {
+    "slug": "freelance-guides",
+    "name": "Freelance Guides",
+    "keywords": [
+      "how to start freelancing",
+      "freelance rates guide",
+      "freelance taxes basics",
+      "finding freelance clients",
+      "freelance contracts guide"
+    ]
+  },
+  {
+    "slug": "business-finance",
+    "name": "Business Finance",
+    "keywords": [
+      "small business bookkeeping",
+      "business tax basics",
+      "separating personal business finances",
+      "invoice payment terms",
+      "cash flow basics"
+    ]
   }
 ]
