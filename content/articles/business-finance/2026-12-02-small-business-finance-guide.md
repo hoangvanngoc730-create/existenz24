@@ -6,7 +6,7 @@ category: "business-finance"
 author: "Existenz24 Editorial Team"
 date: "2026-12-02"
 tags: ["finance", "bookkeeping", "basics", "guide"]
-featuredImage: "https://images.unsplash.com/photo-1515378960530-7c0da6231fb1?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxmcmVlbGFuY2VyJTIwd29ya2luZyUyMGxhcHRvcHxlbnwwfDB8fHwxNzk2OTIxOTAxfDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/business-finance/seed_4fed659789.jpg"
 ---
 
 # Small Business Finance: The Non-Accountant's Guide

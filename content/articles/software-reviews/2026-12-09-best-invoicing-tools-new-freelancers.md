@@ -8,7 +8,7 @@ date: "2026-12-09"
 tags: ["invoicing", "freelance", "tools", "review"]
 rating: 4.3
 price: "free–£12/mo"
-featuredImage: "https://images.unsplash.com/photo-1582005450386-52b25f82d9bb?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxzdGFydHVwJTIwdGVhbSUyMG9mZmljZSUyMG1lZXRpbmd8ZW58MHwwfHx8MTc5NjkxNzQxM3ww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/software-reviews/seed_cde35dec86.jpg"
 ---
 
 # Best Invoicing Tools for New Freelancers
