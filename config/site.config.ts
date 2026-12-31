@@ -16,37 +16,36 @@ export const siteConfig: SiteConfig = {
   categories: [
     {
       id: 'category-1',
-      name: 'Startup Guides',
-      slug: 'startup-guides',
-      description: 'Startup Guides articles and buying advice',
+      name: 'Software Reviews',
+      slug: 'software-reviews',
+      description: 'Business software reviews with honest verdicts',
     },
     {
       id: 'category-2',
-      name: 'Business Software Reviews',
-      slug: 'software-reviews',
-      description: 'Business Software Reviews articles and buying advice',
+      name: 'Software Comparisons',
+      slug: 'software-comparisons',
+      description: 'Business tools compared head to head',
     },
     {
       id: 'category-3',
-      name: 'Business Ideas',
-      slug: 'business-ideas',
-      description: 'Business Ideas articles and buying advice',
+      name: 'Startup Guides',
+      slug: 'startup-guides',
+      description: 'First-year decisions without the guesswork',
     },
     {
       id: 'category-4',
       name: 'Freelance Guides',
       slug: 'freelance-guides',
-      description: 'Freelance Guides articles and buying advice',
+      description: 'Freelance admin, rates and tools',
     },
     {
       id: 'category-5',
-      name: 'Business Finance',
-      slug: 'business-finance',
-      description: 'Business Finance articles and buying advice',
+      name: 'Best Value Picks',
+      slug: 'best-software-picks',
+      description: 'The tools we would actually pay for',
     },
   ],
 };
-
 
 /** 分类 slug → 展示名（文章卡片/标签等处避免直接显示 slug） */
 export function categoryName(slug: string): string {

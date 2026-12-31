@@ -23,8 +23,8 @@ export const homepageConfig = {
   },
 
   categoryMapping: {
-    destinations: ["software","review"],
-    guides: ["startup","guide"],
+    destinations: ["software","comparison","best-software"],
+    guides: ["guide","startup","freelance"],
   },
 
   autoDetection: {
@@ -34,27 +34,27 @@ export const homepageConfig = {
   },
 
   copy: {
-    heroSubtitle: 'Start Your Business Right',
-    heroFallbackDescription: 'Startup guides, business software reviews and ideas worth testing.',
-    heroCtaText: 'Read The Guide',
+    heroSubtitle: 'Trusted Reviews & Honest Verdicts',
+    heroFallbackDescription: 'Independent reviews and comparisons from Existenz24.',
+    heroCtaText: 'Read The Review',
 
-    featuredEyebrow: 'Founder Reads',
-    featuredTitle: 'Top Guides This Month',
+    featuredEyebrow: "What's Hot",
+    featuredTitle: 'Featured Reviews',
 
-    destinationsEyebrow: 'Tools',
-    destinationsTitle: 'Business Software Reviews',
-    destinationsSubtitle: 'The tools every founder should compare',
+    destinationsEyebrow: 'Head-to-Head',
+    destinationsTitle: 'Comparisons & Verdicts',
+    destinationsSubtitle: 'Software Comparisons tested side by side, priced honestly',
 
-    guidesEyebrow: 'Build',
-    guidesTitle: 'Startup Guides',
+    guidesEyebrow: 'Decide',
+    guidesTitle: 'Buying Guides',
 
     latestEyebrow: 'Fresh',
-    latestTitle: 'Latest Business Articles',
+    latestTitle: 'Latest Reviews & Comparisons',
 
-    emptyStateTitle: 'Drafting The Business Plan',
-    emptyStateDescription: 'New startup guides and tool reviews are in the works.',
+    emptyStateTitle: 'Reviews In Progress',
+    emptyStateDescription: 'Our review bench is working on the next batch of comparisons.',
 
-    newsletterTitle: 'Build Something of Your Own',
-    newsletterDescription: 'Startup guides and tool reviews for new founders',
+    newsletterTitle: 'Don\'t Buy The Wrong One',
+    newsletterDescription: 'Weekly verdicts, price checks and new comparisons',
   },
 };
