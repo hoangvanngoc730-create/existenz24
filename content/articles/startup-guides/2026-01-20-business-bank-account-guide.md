@@ -1,5 +1,5 @@
 ---
-title: "Do You Need a Business Bank Account? (And How to Choose)"
+title: "Do You Need a Business Bank Account? (And How to Choose"
 slug: "business-bank-account-guide"
 excerpt: "When a separate account is legally required, when it's merely wise, and the fee structure comparison that decides which bank actually wants your business."
 category: "startup-guides"

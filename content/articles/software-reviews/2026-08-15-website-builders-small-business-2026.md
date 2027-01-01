@@ -1,5 +1,5 @@
 ---
-title: "Website Builders for Small Business: The 2026 Field"
+title: "Website Builders for Small Business: The Field"
 slug: "website-builders-small-business-2026"
 excerpt: "Squarespace, Wix and the challengers compared for small-business reality: who each suits, the hidden renewal costs, and the SEO differences that matter."
 category: "software-reviews"
